@@ -1,9 +1,35 @@
-##  Sobre mim
+# João Pedro Spósito
 
-Tenho 18 anos e curso Engenharia de Software na PUC Minas.
+**Estudante de Engenharia de Software | PUC Minas**
 
-Sou uma pessoa dedicada, disciplinada e comprometida com minha evolução pessoal e profissional. As artes marciais tiveram um papel fundamental na construção da minha mentalidade, fortalecendo valores como constância, respeito e foco em objetivos de longo prazo.
+Sou estudante de Engenharia de Software e busco minha primeira oportunidade de estágio em desenvolvimento de software. Tenho interesse em desenvolvimento web, lógica de programação, automação e integração de sistemas.
 
-Tenho grande interesse e admiração por tecnologia, enxergando na área uma oportunidade contínua de aprendizado, inovação e desenvolvimento.
+As artes marciais fazem parte da minha trajetória e reforçaram valores que também levo para a tecnologia: disciplina, constância e vontade de evoluir.
 
-Este perfil representa minha trajetória, onde compartilho projetos e acompanho minha evolução ao longo do tempo.
+## Tecnologias e ferramentas
+
+- **Linguagens:** Python e JavaScript
+- **Desenvolvimento web:** HTML, CSS, Node.js e JSON Server
+- **Desenvolvimento de jogos:** Pygame
+- **Versionamento:** Git e GitHub
+
+## Projetos
+
+### [Quem é a IA?](https://github.com/JoaoPedroSposito/IntroAlgs_pygame)
+Jogo de investigação desenvolvido em equipe com Python e Pygame. O objetivo é identificar uma IA entre quatro participantes a partir de diálogos e pistas.
+
+Minhas contribuições incluem a interface de escaneamento, o cursor interativo, a barra de progresso, o painel de pistas e a integração de código entre branches.
+
+### Catálogo de jogos
+Projeto acadêmico de desenvolvimento web para explorar e catalogar jogos, utilizando HTML, CSS, JavaScript, Node.js e JSON Server.
+
+### Plataforma de segurança feminina
+Projeto acadêmico em equipe voltado à segurança no deslocamento, com integração da API Mapbox para localização e mapas.
+
+## Próximos passos
+
+Aprofundar meus conhecimentos em Java, bancos de dados e engenharia de requisitos.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/joaopedrosposito/)
