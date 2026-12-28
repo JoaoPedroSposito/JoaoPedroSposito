@@ -4,8 +4,6 @@
 
 Sou estudante de Engenharia de Software e busco minha primeira oportunidade de estágio em desenvolvimento de software. Tenho interesse em desenvolvimento web, lógica de programação, automação e integração de sistemas.
 
-As artes marciais fazem parte da minha trajetória e reforçaram valores que também levo para a tecnologia: disciplina, constância e vontade de evoluir.
-
 ## Tecnologias e ferramentas
 
 - **Linguagens:** Python e JavaScript
